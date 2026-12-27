@@ -1,13 +1,9 @@
 
 # Hi, I'm Gideon Gontor
 
-Cloud Solution Architect at Microsoft, specialising in AI,
-Power Platform, business applications and enterprise
-cloud architecture.
+I work on Power Platform, Copilot and Azure, and the governance around them.
 
-I share practical technical guidance, architecture patterns,
-reusable code and demonstrations to help organisations
-adopt Microsoft technologies securely and effectively.
+I put sample code and patterns here, and write them up at [gontor.co.uk](https://gontor.co.uk).
 
 ## Areas of expertise
 
@@ -38,5 +34,4 @@ adopt Microsoft technologies securely and effectively.
 
 ---
 
-The views expressed here are my own and do not
-necessarily represent those of my employer.
+The views here are my own.
